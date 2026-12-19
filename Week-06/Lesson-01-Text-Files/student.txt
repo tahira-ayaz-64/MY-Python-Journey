@@ -1,0 +1,6 @@
+Name: Tahira
+Course: Python
+Week: 06
+University :MUST
+Semester: 5th
+Learning: File Handling
